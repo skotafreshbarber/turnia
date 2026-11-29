@@ -1,4 +1,14 @@
-# React + TypeScript + Vite
+# TURNIA by Skota
+
+Panel administrativo local. Se probó con Node 24.19. Desde la carpeta del repositorio ejecuta `npm ci` y `npm run dev`. Abre la dirección local de Vite. La vista pública anterior sigue disponible en `/reservar` como demostración.
+
+Comienza en Configuración para editar nombre, foto, horario y descanso. Registra tus clientes, servicios y barberos antes de agendar. Las citas completadas suman a los ingresos del día programado. Las citas canceladas liberan el horario. La agenda conserva el precio y duración registrados al reservar.
+
+El servidor local guarda la información en `.turnia/agenda.sqlite`, excluida de Git. Para respaldarla, detén el servidor y copia la carpeta .turnia. La API acepta conexiones de la computadora local. Publicar la carpeta dist por sí sola no proporciona almacenamiento, cuentas de usuario ni sincronización entre dispositivos.
+
+Verificación: `npm run build`, `npm run lint`, `node --test tests/agenda.test.mjs`.
+
+## Plantilla original
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
